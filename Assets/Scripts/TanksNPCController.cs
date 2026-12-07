@@ -26,7 +26,7 @@ public class TanksNPCController : MonoBehaviour {
     private float moveSpeed = 1.0f; // velocidade de desprazamento da unidade cando non dispara
 
     // Control de cadencia de disparo
-    static float delayReset = 0.2f; 
+    static float delayReset = 2f; 
     float delay = delayReset; 
 
     // Instancia o prefab da bala e lle dá a velocidade inicial ao Rigidbody.
